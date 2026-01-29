@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Check } from 'lucide-react'
+// Removed unused import Check from lucide-react
 
 export default function LocalConveyanceSetup() {
   const [formData, setFormData] = useState({

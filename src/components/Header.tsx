@@ -1,16 +1,15 @@
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import { User, ChevronDown, Settings, LogOut } from 'lucide-react'
+import { User, ChevronDown, Settings } from 'lucide-react'
 
 interface HeaderProps {
   userRole: 'admin' | 'employee'
   onRoleChange?: (role: 'admin' | 'employee') => void
 }
 
-export default function Header({ userRole, onRoleChange }: HeaderProps) {
+export default function Header({ onRoleChange }: HeaderProps) {
   const navigate = useNavigate()
   const [showRoleDropdown, setShowRoleDropdown] = useState(false)
-  const [showUserMenu, setShowUserMenu] = useState(false)
   const userName = localStorage.getItem('userName') || 'Demo User'
   const companyName = localStorage.getItem('companyName') || 'DEMO_VERSION_INDIA_PVT_LTD'
   const currentRole = localStorage.getItem('userRole') || 'employee'
@@ -91,11 +90,7 @@ export default function Header({ userRole, onRoleChange }: HeaderProps) {
 
         {/* User Info */}
         <div className="flex items-center space-x-3">
-          <div
-            className="relative"
-            onMouseEnter={() => setShowUserMenu(true)}
-            onMouseLeave={() => setShowUserMenu(false)}
-          >
+          <div className="relative">
             <button className="flex items-center space-x-2 bg-gray-50 px-4 py-2 rounded-lg hover:bg-gray-100 transition-colors cursor-pointer">
               <User className="w-5 h-5 text-gray-600" />
               <div className="text-right">

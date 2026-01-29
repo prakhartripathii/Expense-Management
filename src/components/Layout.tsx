@@ -1,5 +1,4 @@
 import { ReactNode, useState, useEffect } from 'react'
-import { useNavigate } from 'react-router-dom'
 import Sidebar from './Sidebar'
 import Header from './Header'
 
@@ -10,7 +9,6 @@ interface LayoutProps {
 
 export default function Layout({ children, userRole: initialRole }: LayoutProps) {
   const [userRole, setUserRole] = useState<'admin' | 'employee'>(initialRole)
-  const navigate = useNavigate()
 
   useEffect(() => {
     const storedRole = localStorage.getItem('userRole') as 'admin' | 'employee' | null

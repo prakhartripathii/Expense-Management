@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Settings, Users, Receipt, Shield, Workflow, DollarSign, CreditCard, Car, Phone, Cog } from 'lucide-react'
+import { Settings, Receipt, Shield, Workflow, DollarSign, CreditCard, Car, Phone, Cog } from 'lucide-react'
 
 export default function AdminDashboard() {
   const setupSteps = [

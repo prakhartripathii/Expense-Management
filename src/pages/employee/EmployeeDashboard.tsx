@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Plus, FileText, Clock, CheckCircle, XCircle, TrendingUp } from 'lucide-react'
+import { Plus, Clock, CheckCircle, XCircle, TrendingUp } from 'lucide-react'
 
 export default function EmployeeDashboard() {
   const stats = [
