@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Management UI - Figma Reference</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .sidebar-gradient {
+            background: linear-gradient(180deg, #4c1d95 0%, #5b21b6 100%);
+        }
+        .purple-gradient {
+            background: linear-gradient(to right, #7c3aed, #6d28d9);
+        }
+        .screen-preview {
+            border: 2px dashed #9ca3af;
+            min-height: 600px;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 p-8">
+    <div class="max-w-7xl mx-auto">
+        <h1 class="text-4xl font-bold text-gray-900 mb-8">Expense Management UI - Figma Reference Screens</h1>
+        <p class="text-gray-600 mb-8">This document shows all UI screens for reference when creating the Figma design file.</p>
+
+        <!-- Admin Dashboard -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">1. Admin Dashboard</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6 screen-preview">
+                <div class="flex h-full">
+                    <!-- Sidebar -->
+                    <div class="w-64 sidebar-gradient text-white p-6">
+                        <div class="flex items-center space-x-2 mb-8">
+                            <span class="text-xl font-bold">🏠 Work Web</span>
+                        </div>
+                        <nav class="space-y-2">
+                            <div class="px-4 py-3 rounded-lg bg-purple-600">My Workspace</div>
+                            <div class="px-4 py-3 rounded-lg">
+                                <div class="flex items-center justify-between">
+                                    <span>💰 Expense Management</span>
+                                    <span>▼</span>
+                                </div>
+                                <div class="ml-4 mt-2 space-y-1">
+                                    <div class="px-3 py-2 rounded bg-purple-600">Set up</div>
+                                    <div class="px-3 py-2 rounded">Local Conveyance</div>
+                                    <div class="px-3 py-2 rounded">Communication Conveyance</div>
+                                </div>
+                            </div>
+                        </nav>
+                    </div>
+                    <!-- Main Content -->
+                    <div class="flex-1 bg-gray-100 p-6">
+                        <div class="bg-white rounded-lg shadow p-6 mb-6">
+                            <h1 class="text-3xl font-bold mb-2">Admin Dashboard</h1>
+                            <p class="text-gray-600">Configure your expense management system</p>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Quick Setup & Configuration</h3>
+                        <div class="grid grid-cols-3 gap-4 mb-8">
+                            <div class="bg-white rounded-lg shadow p-6">
+                                <div class="w-12 h-12 bg-purple-600 rounded-lg mb-4"></div>
+                                <h4 class="font-semibold mb-2">General Setup</h4>
+                                <p class="text-sm text-gray-600">Configure settings</p>
+                            </div>
+                            <div class="bg-white rounded-lg shadow p-6">
+                                <div class="w-12 h-12 bg-orange-500 rounded-lg mb-4"></div>
+                                <h4 class="font-semibold mb-2">Local Conveyance</h4>
+                                <p class="text-sm text-gray-600">Setup local conveyance</p>
+                            </div>
+                            <div class="bg-white rounded-lg shadow p-6">
+                                <div class="w-12 h-12 bg-teal-500 rounded-lg mb-4"></div>
+                                <h4 class="font-semibold mb-2">Communication</h4>
+                                <p class="text-sm text-gray-600">Configure communication</p>
+                            </div>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-4">Complete System Setup</h3>
+                        <div class="grid grid-cols-3 gap-4">
+                            <div class="bg-white rounded-lg shadow p-6">
+                                <div class="w-12 h-12 bg-blue-500 rounded-lg mb-4"></div>
+                                <h4 class="font-semibold mb-2">Organization</h4>
+                                <p class="text-sm text-gray-600">Company details</p>
+                            </div>
+                            <div class="bg-white rounded-lg shadow p-6">
+                                <div class="w-12 h-12 bg-green-500 rounded-lg mb-4"></div>
+                                <h4 class="font-semibold mb-2">Expense Categories</h4>
+                                <p class="text-sm text-gray-600">Define categories</p>
+                            </div>
+                            <div class="bg-white rounded-lg shadow p-6">
+                                <div class="w-12 h-12 bg-yellow-500 rounded-lg mb-4"></div>
+                                <h4 class="font-semibold mb-2">Policy & Compliance</h4>
+                                <p class="text-sm text-gray-600">Configure policies</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Setup Page -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">2. Setup Page</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6 screen-preview">
+                <div class="purple-gradient rounded-lg p-6 mb-6">
+                    <h1 class="text-3xl font-bold text-white">Setup</h1>
+                </div>
+                <div class="bg-white rounded-lg shadow p-8">
+                    <h2 class="text-2xl font-semibold mb-6">Configuration</h2>
+                    <div class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Employee Department</label>
+                            <select class="w-full px-4 py-2 border rounded-lg">
+                                <option>Select</option>
+                                <option>IT</option>
+                                <option>HR</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">L1 Approval</label>
+                            <div class="flex space-x-6">
+                                <label><input type="radio" name="l1"> Yes</label>
+                                <label><input type="radio" name="l1"> No</label>
+                            </div>
+                        </div>
+                        <button class="bg-purple-600 text-white px-6 py-3 rounded-lg">Add</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Local Conveyance Setup -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">3. Local Conveyance Setup</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6 screen-preview">
+                <div class="purple-gradient rounded-lg p-6 mb-6">
+                    <h1 class="text-3xl font-bold text-white">Local conveyance Setup</h1>
+                </div>
+                <div class="bg-white rounded-lg shadow p-8">
+                    <h2 class="text-2xl font-bold mb-6">New Setup</h2>
+                    <div class="grid grid-cols-4 gap-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Mode</label>
+                            <select class="w-full px-4 py-2 border rounded-lg">
+                                <option>Select</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Option</label>
+                            <select class="w-full px-4 py-2 border rounded-lg">
+                                <option>Select</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Bands</label>
+                            <button class="w-full px-4 py-2 border rounded-lg flex justify-between">
+                                <span>0 selected</span>
+                                <span>→</span>
+                            </button>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Rate</label>
+                            <input type="number" class="w-full px-4 py-2 border rounded-lg">
+                        </div>
+                    </div>
+                    <div class="mt-6">
+                        <label class="flex items-center space-x-2">
+                            <input type="checkbox"> 
+                            <span>Invoice Required</span>
+                        </label>
+                    </div>
+                    <button class="bg-purple-600 text-white px-8 py-3 rounded-lg mt-6">Submit</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Employee Dashboard -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">4. Employee Dashboard</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6 screen-preview">
+                <div class="flex justify-between items-center mb-6">
+                    <div>
+                        <h1 class="text-3xl font-bold mb-2">Employee Dashboard</h1>
+                        <p class="text-gray-600">Manage your expense claims</p>
+                    </div>
+                    <button class="bg-purple-600 text-white px-6 py-3 rounded-lg">+ Create Expense</button>
+                </div>
+                <div class="grid grid-cols-4 gap-6 mb-6">
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <p class="text-sm text-gray-600 mb-1">Pending Claims</p>
+                        <p class="text-2xl font-bold">5</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <p class="text-sm text-gray-600 mb-1">Approved</p>
+                        <p class="text-2xl font-bold">12</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <p class="text-sm text-gray-600 mb-1">Rejected</p>
+                        <p class="text-2xl font-bold">2</p>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <p class="text-sm text-gray-600 mb-1">Total This Month</p>
+                        <p class="text-2xl font-bold">₹45,000</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h2 class="text-xl font-semibold mb-4">Recent Claims</h2>
+                    <div class="space-y-3">
+                        <div class="flex justify-between p-4 border rounded-lg">
+                            <div>
+                                <p class="font-medium">Travel</p>
+                                <p class="text-sm text-gray-600">2024-01-15</p>
+                            </div>
+                            <div class="text-right">
+                                <p class="font-semibold">₹5,000</p>
+                                <span class="text-xs px-2 py-1 rounded bg-yellow-100 text-yellow-800">Pending</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Create Expense -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">5. Create Expense</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6 screen-preview">
+                <div class="bg-white rounded-lg shadow p-6 mb-6">
+                    <h1 class="text-3xl font-bold mb-2">Create Expense Claim</h1>
+                    <p class="text-gray-600">Fill in the details and attach receipt</p>
+                </div>
+                <div class="bg-white rounded-lg shadow p-8">
+                    <div class="grid grid-cols-2 gap-6 mb-6">
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Expense Type *</label>
+                            <select class="w-full px-4 py-2 border rounded-lg">
+                                <option>Select Expense Type</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium mb-2">Amount (₹) *</label>
+                            <input type="number" class="w-full px-4 py-2 border rounded-lg">
+                        </div>
+                    </div>
+                    <div class="mb-6">
+                        <label class="block text-sm font-medium mb-2">Receipt / Invoice *</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-6 text-center">
+                            <div class="text-5xl mb-2">📤</div>
+                            <p class="text-sm text-gray-600">Click to upload receipt</p>
+                            <p class="text-xs text-gray-500">PNG, JPG, PDF up to 10MB</p>
+                        </div>
+                    </div>
+                    <div class="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
+                        <h3 class="font-semibold text-blue-900 mb-2">System will validate:</h3>
+                        <ul class="list-disc list-inside text-sm text-blue-800">
+                            <li>Policy limits</li>
+                            <li>Duplicate expenses</li>
+                            <li>Missing receipts</li>
+                            <li>Budget availability</li>
+                        </ul>
+                    </div>
+                    <div class="flex space-x-4">
+                        <button class="bg-purple-600 text-white px-6 py-3 rounded-lg">Submit Claim</button>
+                        <button class="bg-gray-200 text-gray-700 px-6 py-3 rounded-lg">Cancel</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Approval Queue -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">6. Approval Queue</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6 screen-preview">
+                <div class="bg-white rounded-lg shadow p-6 mb-6">
+                    <h1 class="text-3xl font-bold mb-2">Approval Queue</h1>
+                    <p class="text-gray-600">Review and approve expense claims</p>
+                </div>
+                <div class="grid grid-cols-3 gap-6">
+                    <div class="col-span-2 space-y-4">
+                        <div class="bg-white rounded-lg shadow p-6 border-2 border-purple-500">
+                            <div class="flex justify-between mb-4">
+                                <div>
+                                    <h3 class="font-semibold">#1</h3>
+                                    <p class="text-sm text-gray-600">John Doe (EMP001)</p>
+                                </div>
+                                <div class="text-right">
+                                    <p class="font-bold text-lg">₹5,000</p>
+                                    <span class="text-xs px-2 py-1 rounded bg-green-100 text-green-800">on time</span>
+                                </div>
+                            </div>
+                            <p class="text-sm text-gray-700">Travel - Flight tickets</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg shadow p-6">
+                        <h2 class="text-xl font-semibold mb-4">Review Claim</h2>
+                        <div class="space-y-4">
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Comments</label>
+                                <textarea class="w-full px-4 py-2 border rounded-lg" rows="3"></textarea>
+                            </div>
+                            <button class="w-full bg-green-600 text-white py-3 rounded-lg mb-2">Approve</button>
+                            <button class="w-full bg-yellow-600 text-white py-3 rounded-lg mb-2">Send Back</button>
+                            <button class="w-full bg-red-600 text-white py-3 rounded-lg">Reject</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Claims List -->
+        <section class="mb-12">
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">7. My Claims</h2>
+            <div class="bg-white rounded-lg shadow-lg p-6 screen-preview">
+                <div class="bg-white rounded-lg shadow p-6 mb-6">
+                    <h1 class="text-3xl font-bold mb-2">My Claims</h1>
+                    <p class="text-gray-600">View and track all your expense claims</p>
+                </div>
+                <div class="flex justify-between mb-6">
+                    <input type="text" placeholder="Search claims..." class="px-4 py-2 border rounded-lg w-64">
+                    <select class="px-4 py-2 border rounded-lg">
+                        <option>All Status</option>
+                        <option>Pending</option>
+                        <option>Approved</option>
+                    </select>
+                </div>
+                <table class="w-full">
+                    <thead>
+                        <tr class="border-b">
+                            <th class="text-left py-3 px-4">ID</th>
+                            <th class="text-left py-3 px-4">Category</th>
+                            <th class="text-left py-3 px-4">Amount</th>
+                            <th class="text-left py-3 px-4">Status</th>
+                            <th class="text-left py-3 px-4">Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b">
+                            <td class="py-3 px-4">#1</td>
+                            <td class="py-3 px-4">Travel</td>
+                            <td class="py-3 px-4 font-semibold">₹5,000</td>
+                            <td class="py-3 px-4">
+                                <span class="text-xs px-2 py-1 rounded bg-yellow-100 text-yellow-800">Pending</span>
+                            </td>
+                            <td class="py-3 px-4">
+                                <button class="text-purple-600">👁️</button>
+                                <button class="text-gray-600 ml-2">📥</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="mt-12 p-8 bg-blue-50 rounded-lg">
+        <h2 class="text-2xl font-bold text-blue-900 mb-4">Design System Reference</h2>
+        <div class="grid grid-cols-2 gap-8">
+            <div>
+                <h3 class="font-semibold mb-2">Colors</h3>
+                <div class="space-y-2">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-purple-600 rounded"></div>
+                        <span>Primary Purple: #7c3aed</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-gray-100 rounded"></div>
+                        <span>Background: #f3f4f6</span>
+                    </div>
+                    <div class="flex items-center space-x-3">
+                        <div class="w-12 h-12 bg-gray-900 rounded"></div>
+                        <span>Text Dark: #111827</span>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <h3 class="font-semibold mb-2">Components</h3>
+                <div class="space-y-3">
+                    <button class="bg-purple-600 text-white px-6 py-2 rounded-lg">Primary Button</button>
+                    <button class="bg-gray-200 text-gray-700 px-6 py-2 rounded-lg">Secondary Button</button>
+                    <div class="px-3 py-1 bg-yellow-100 text-yellow-800 rounded-full text-sm inline-block">Status Badge</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
